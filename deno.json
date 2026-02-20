@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "lib": ["deno.ns", "dom"]
+  },
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "check": "deno check --config=deno.json supabase/functions/*.ts supabase/functions/*/index.ts"
+  }
+}
